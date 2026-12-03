@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T00:36:53.428942+00:00",
-  "total_images": 170,
+  "generated_at": "2026-12-03T05:47:37.985822+00:00",
+  "total_images": 175,
   "images": [
     {
       "path": "amex/amazon-business.avif",
@@ -348,6 +348,11 @@
       "sha256": "a6bca3ff4fd3c010a7981d66a76b74397562786cd943ceaaf4a1392795b1500e"
     },
     {
+      "path": "barclays/wyndham-rewards-earner-premier.png",
+      "bytes": 121209,
+      "sha256": "cf8d547ccafeecbcd9ef76d8d164d00ba256c7e221e3b468dd37c3899a204383"
+    },
+    {
       "path": "barclays/wyndham-rewards-earner.svg",
       "bytes": 1535763,
       "sha256": "8c0532f9e3db3d6668714bc2d3a8ab075dd88cfb96e185a90e03793f0928ff5d"
@@ -431,6 +436,11 @@
       "path": "chase/freedom-flex.png",
       "bytes": 75534,
       "sha256": "6f7d45ff140d9b928eb7507a018b44e02a5625801e638c452f5eaf5f8c5e106b"
+    },
+    {
+      "path": "chase/freedom-rise.png",
+      "bytes": 85178,
+      "sha256": "16c4315134305b2f54b19edddeafc93dd8bf0872b593240cbb128e86cfe44e19"
     },
     {
       "path": "chase/freedom-unlimited.png",
@@ -598,6 +608,11 @@
       "sha256": "5872d2714abbaa8d33f2c7debb5cd05398a5c8f57fd6f3498365247943dc85a3"
     },
     {
+      "path": "citi/costco-anywhere-visa.png",
+      "bytes": 104126,
+      "sha256": "ba64f59d377e1e0598c6a524698a8ac3d0f13aab9db5cfdabb9d498540ef68d8"
+    },
+    {
       "path": "citi/custom-cash.png",
       "bytes": 63568,
       "sha256": "618e3155d7389d7b2d7e7f202ee6dc7119af687d901494783e94f1312354db7c"
@@ -711,6 +726,11 @@
       "path": "pnc/cash-rewards-visa-signature-business.webp",
       "bytes": 18144,
       "sha256": "2e2ae230e9250ad450699ea189ef931b1a71fddb830867e1ecfa92d29be3041e"
+    },
+    {
+      "path": "pnc/cash-rewards.jpg",
+      "bytes": 19402,
+      "sha256": "bee0cd8a79710f567d2d2801c5079b7bd7f0b35a8beb726d08debac23d4faf82"
     },
     {
       "path": "synchrony/amazon-prime-store-card.png",
@@ -851,6 +871,11 @@
       "path": "wellsfargo/signify-business-cash.png",
       "bytes": 111684,
       "sha256": "eda2dc07b1124340e8dc084f82c37462a915547e9ae329ea6344aba71b7d18ac"
+    },
+    {
+      "path": "wp-content/uploads/ihg-premier-select-business.png",
+      "bytes": 244658,
+      "sha256": "6bac9f6544cfac0c5ada4f2a07e72cf2395f963b8ad31446bb827dcf046c50af"
     }
   ]
 }
